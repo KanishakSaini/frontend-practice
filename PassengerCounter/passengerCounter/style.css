@@ -1,0 +1,39 @@
+body{
+    align-items: center;
+    display: flex;
+    background-color: peachpuff;
+    flex-direction: column; 
+}
+
+h1{
+    margin-top: 20px;
+    font-size: 60px;
+}
+
+h2{
+    margin-top: 0px;
+    font-size: 50px;
+}
+
+#save-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    padding : 10px 36px;
+}
+
+
+#increment-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: darkred;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
